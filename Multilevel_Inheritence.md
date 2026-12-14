@@ -26,7 +26,36 @@ To write a Python program that uses multilevel inheritance to get and display a 
    - Print all details using class methods.
 
 ## Program
-Add code here
+```
+class parent:
+    def __init__(self,name):
+        self.name=name
+    def getname(self):
+        print(self.name)
 
+class child(parent):
+    def __init__(self, name,age):
+        super().__init__(name)
+        self.age=age
+    def getage(self):
+        print(self.age)
+
+class grandchild(child):
+    def __init__(self, name, age,location):
+        super().__init__(name, age)
+        self.location=location
+    def getlocation(self):
+        print(self.location)
+
+name=str(input('enter name: '))
+age=int(input('enter age: '))
+location=str(input('enter location: '))
+obj=grandchild(name,age,location)
+obj.getname()
+obj.getage()
+obj.getlocation()
+
+```
 ## Sample Output
 
+<img width="231" height="130" alt="image" src="https://github.com/user-attachments/assets/129bf9e1-fb80-4696-85e4-dd72e064b812" />
