@@ -12,8 +12,19 @@ To write a Python program that creates a **Student** class with a **default cons
 
 ## 🧾 Program
 
-Add code here
+```
+a=str(input('Enter the student name: '))
+class student:
+    def __init__(self):
+        self.a=a
+    def show(self):
+        print(self.a)
 
+obj=student()
+obj.show()
+```
 ## Output
+<img width="267" height="41" alt="image" src="https://github.com/user-attachments/assets/2221ea06-9825-47ac-8c71-42fdc3c6f277" />
 
 ## Result
+Successfully wrote a Python program that creates a **Student** class with a **default constructor** and a method to display a welcome message along with the student’s name provided by the user.
